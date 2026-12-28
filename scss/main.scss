@@ -1,9 +1,7 @@
 
 // abstracts//////////////////////////////////////////
 
-@use "./abstracts/mixins";
-@use "./abstracts/typography";
-@use "./abstracts/variables";
+@use "abstracts/index";
 
 // reset////////////////////////////////////////
 @use "./reset";
